@@ -1,0 +1,11 @@
+package models;
+
+public enum RoomType {
+	SIMPLEROOM,
+	DOUBLEROOM,
+	SENTIDOROOM,
+	FAMILYROOM,
+	FITNESSROOM,
+	SENTIDOFAMILYROOM,
+
+}
